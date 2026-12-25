@@ -145,6 +145,106 @@
       }
     },
     {
+      "name": "theme-ayu",
+      "source": "./plugins/theme-ayu",
+      "category": "theme",
+      "description": "Ayu: warm orange on deep ink or clean white",
+      "locales": {
+        "zh-Hant": "Ayu：墨黑或純淨的白，配暖橘",
+        "zh-Hans": "Ayu：墨黑或纯净的白，配暖橘"
+      }
+    },
+    {
+      "name": "theme-github",
+      "source": "./plugins/theme-github",
+      "category": "theme",
+      "description": "GitHub: the familiar blue, green and red of code review",
+      "locales": {
+        "zh-Hant": "GitHub：看 code review 最熟悉的藍、綠、紅",
+        "zh-Hans": "GitHub：看 code review 最熟悉的蓝、绿、红"
+      }
+    },
+    {
+      "name": "theme-flexoki",
+      "source": "./plugins/theme-flexoki",
+      "category": "theme",
+      "description": "Flexoki: inky colors on paper, black or cream",
+      "locales": {
+        "zh-Hant": "Flexoki：紙上油墨般的顏色，墨黑或米白",
+        "zh-Hans": "Flexoki：纸上油墨般的颜色，墨黑或米白"
+      }
+    },
+    {
+      "name": "theme-night-owl",
+      "source": "./plugins/theme-night-owl",
+      "category": "theme",
+      "description": "Night Owl: deep navy for late nights; the light one is Light Owl",
+      "locales": {
+        "zh-Hant": "Night Owl：熬夜用的深藍，淺色是 Light Owl",
+        "zh-Hans": "Night Owl：熬夜用的深蓝，浅色是 Light Owl"
+      }
+    },
+    {
+      "name": "theme-vitesse",
+      "source": "./plugins/theme-vitesse",
+      "category": "theme",
+      "description": "Vitesse: quiet muted greens on near black or white",
+      "locales": {
+        "zh-Hant": "Vitesse：近黑或純白上的低調苔綠",
+        "zh-Hans": "Vitesse：近黑或纯白上的低调苔绿"
+      }
+    },
+    {
+      "name": "theme-iceberg",
+      "source": "./plugins/theme-iceberg",
+      "category": "theme",
+      "description": "Iceberg: calm bluish grays",
+      "locales": {
+        "zh-Hant": "Iceberg：沉靜的藍灰",
+        "zh-Hans": "Iceberg：沉静的蓝灰"
+      }
+    },
+    {
+      "name": "theme-nightfox",
+      "source": "./plugins/theme-nightfox",
+      "category": "theme",
+      "description": "Nightfox: soft slate blue; the light one is Dayfox",
+      "locales": {
+        "zh-Hant": "Nightfox：柔和的石板藍，淺色是 Dayfox",
+        "zh-Hans": "Nightfox：柔和的石板蓝，浅色是 Dayfox"
+      }
+    },
+    {
+      "name": "theme-matcha",
+      "source": "./plugins/theme-matcha",
+      "category": "theme",
+      "description": "Matcha: tea greens; the dark one is roasted tea",
+      "locales": {
+        "zh-Hant": "抹茶：茶綠色，深色像焙過的茶",
+        "zh-Hans": "抹茶：茶绿色，深色像焙过的茶"
+      }
+    },
+    {
+      "name": "theme-lavender",
+      "source": "./plugins/theme-lavender",
+      "category": "theme",
+      "description": "Lavender: soft violet; the dark one is dusk purple",
+      "locales": {
+        "zh-Hant": "薰衣草：柔和的紫，深色是暮色",
+        "zh-Hans": "薰衣草：柔和的紫，深色是暮色"
+      }
+    },
+    {
+      "name": "theme-graphite",
+      "source": "./plugins/theme-graphite",
+      "category": "theme",
+      "description": "Graphite: neutral grays with color kept for what matters",
+      "locales": {
+        "zh-Hant": "石墨：中性的灰，顏色只留給要緊的地方",
+        "zh-Hans": "石墨：中性的灰，颜色只留给要紧的地方"
+      }
+    },
+    {
       "name": "theme-contrast",
       "source": "./plugins/theme-contrast",
       "category": "theme",

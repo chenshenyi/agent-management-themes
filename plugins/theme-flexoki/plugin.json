@@ -1,0 +1,19 @@
+{
+  "protocol": 2,
+  "name": "theme-flexoki",
+  "title": "Flexoki",
+  "description": "Flexoki: inky colors on paper, black or cream",
+  "version": "0.1.0",
+  "tags": [
+    "Themes"
+  ],
+  "locales": {
+    "zh-Hant": "locales/zh-Hant.toml",
+    "zh-Hans": "locales/zh-Hans.toml"
+  },
+  "level": "data",
+  "theme": "theme.toml",
+  "contributes": [
+    "theme"
+  ]
+}
